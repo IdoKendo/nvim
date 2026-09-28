@@ -6,4 +6,13 @@ return {
     root_markers = {
         "flake.nix",
     },
+    settings = {
+        ["nil"] = {
+            nix = {
+                flake = {
+                    autoArchive = true,
+                },
+            },
+        },
+    },
 }
