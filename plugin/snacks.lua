@@ -4,6 +4,8 @@ local snacks = require("snacks")
 
 snacks.setup({
     gitbrowse = {},
+    indent = {},
+    notifier = {},
 })
 
 local function system(cmd, err)

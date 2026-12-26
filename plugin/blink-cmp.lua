@@ -4,14 +4,14 @@ vim.api.nvim_create_autocmd("InsertEnter", {
         vim.pack.add({
             {
                 src = "https://github.com/saghen/blink.compat",
-                version = vim.version.range(">=0.0.0"),
+                version = vim.version.range("2.*"),
             },
             "https://github.com/rafamadriz/friendly-snippets",
             "https://github.com/mfussenegger/nvim-dap",
             "https://github.com/rcarriga/cmp-dap",
             {
                 src = "https://github.com/saghen/blink.cmp",
-                version = vim.version.range(">=1.0.0 <2.0.0"),
+                version = vim.version.range("1.*"),
             },
         })
 

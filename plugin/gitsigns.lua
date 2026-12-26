@@ -9,7 +9,7 @@ vim.keymap.set("n", "[h", ":Gitsigns prev_hunk<CR>", { desc = "Previous [H]unk" 
 vim.keymap.set("n", "<leader>gS", function()
     local sha = vim.fn.input("Commit SHA: ")
     if sha and sha ~= "" then
-        local command = ":Gitsigns show " .. sha
+        local command = ":Gitsigns show " .. sha .. ":%"
         vim.cmd(command)
     end
 end, { desc = "[G]it [S]how commit" })

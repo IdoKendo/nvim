@@ -1,4 +1,5 @@
 -- Buffer navigation
+vim.keymap.set("n", "<leader>fv", "<Plug>(nvim-dir-up)", { desc = "[F]ile [V]iewer" })
 vim.keymap.set("n", "}", "}zz", { desc = "Next empty line" })
 vim.keymap.set("n", "{", "{zz", { desc = "Previous empty line" })
 
@@ -43,8 +44,4 @@ vim.keymap.set("n", "<leader>ttp", ":InspectTree<CR>", { desc = "[T]oggle [T]ree
 vim.keymap.set("n", "<C-f>", "<cmd>silent !tmux neww ~/.local/scripts/session.sh<CR>")
 
 -- Restart neovim in place
-vim.keymap.set("n", "<leader>R", function()
-    local session = vim.fn.fnameescape(vim.fn.stdpath("state") .. "/restart_session.vim")
-    vim.cmd("mksession! " .. session)
-    vim.cmd("restart source " .. session)
-end, { desc = "[R]estart Neovim" })
+vim.keymap.set("n", "<leader>R", "<cmd>restart<CR>", { desc = "[R]estart Neovim" })

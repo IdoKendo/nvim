@@ -2,7 +2,7 @@
 
 ## 1) Overview
 
-This repository is my Neovim 0.12+ config.
+This repository is my Neovim 0.13+ config.
 
 ## 2) Repository structure
 
@@ -27,7 +27,7 @@ This repository is my Neovim 0.12+ config.
 
 ### Base requirements
 
-- [Neovim](https://neovim.io/) **>= 0.12.0** (uses `vim.pack` and modern `vim.lsp` APIs).
+- [Neovim](https://neovim.io/) **>= 0.13.0**.
 - [git](https://git-scm.com/) (for cloning + plugin fetches).
 
 ### Feature requirements
